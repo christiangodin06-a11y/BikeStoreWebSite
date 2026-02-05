@@ -1,0 +1,64 @@
+<!-- 
+    This is the main page of the Bike Shop application.
+    It displays the available bikes and allows users to search for them.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic metadata for the page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Shop</title>
+    <!-- Link to the external stylesheet for styling -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header section with the main title and navigation -->
+    <header>
+        <h1>Welcome to the Bike Shop</h1>
+        <nav>
+            <ul class="nav-menu">
+                <li>Become a member!</li>
+                <!-- Link to the registration page -->
+                <li><a href="signUpForm.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content area of the page -->
+    <main>
+        <!-- Section for searching bikes -->
+        <section id="search-section">
+            <h2>Find Your Bike</h2>
+            <!-- Search form -->
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Search for bikes...">
+            </form>
+        </section>
+
+        <!-- Section for displaying the bike catalog -->
+        <section id="bike-catalog">
+            <h2>Our Bikes</h2>
+            <!-- Container where bike items will be dynamically inserted by JavaScript -->
+            <div id="bike-container" class="bike-grid">
+                <!-- Bike items will be dynamically inserted here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer section with copyright information -->
+    <footer>
+        <p>&copy; 2025 Bike Shop</p>
+    </footer>
+
+    <!-- 
+        JavaScript files are included at the end of the body to ensure the HTML is loaded first.
+        - api.js: Handles communication with the backend API.
+        - app.js: Contains the main application logic for the frontend.
+    -->
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
